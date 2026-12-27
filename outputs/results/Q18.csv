@@ -1,0 +1,6 @@
+order_status,pct_of_orders,pct_of_value
+Cancelled,20.8,21.9
+Pending,19.8,20.3
+Shipped,19.6,19.5
+Delivered,19.3,19.2
+Returned,20.6,19.2
